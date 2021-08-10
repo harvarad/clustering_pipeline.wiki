@@ -1,6 +1,6 @@
-## # Welcome to the clustering_pipeline wiki!
+## Welcome to the clustering_pipeline wiki!
 
-### ## End to end pipeline to be used for Segmentation projects Contains -
+### End to end pipeline to be used for Segmentation projects Contains -
 
 * Feature reduction using collinearity
 * Feature scaling using min-max-scaler
